@@ -1,0 +1,4197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Mastering Contract Drafting & Freelancing — Lawctopus Law School
+    </title>
+    <meta
+      name="description"
+      content="6-Month Expert-Level Online Course. 54 live sessions, 24+ contracts, top-rated Upwork freelancing training. Join 20,000+ learners. Only ₹24,999."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Public+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ox: #6b1c1c; /* oxblood primary */
+        --ox-dark: #4a1010; /* deep oxblood */
+        --ox-light: #8c2c2c; /* hover state */
+        --brass: #b8922a; /* brass accent */
+        --brass-lt: #d4a843; /* lighter brass */
+        --paper: #faf7f2; /* warm paper background */
+        --paper-dk: #f0ebe0; /* slightly darker paper */
+        --ink: #1e1410; /* near-black body text */
+        --ink-soft: #5c4a3a; /* secondary text */
+        --rule: #d9cfc0; /* divider lines */
+        --white: #ffffff;
+
+        --ff-display: "Fraunces", Georgia, serif;
+        --ff-body: "Public Sans", system-ui, sans-serif;
+        --ff-mono: "JetBrains Mono", "Courier New", monospace;
+
+        --radius-sm: 4px;
+        --radius: 8px;
+        --radius-lg: 16px;
+
+        --shadow-sm:
+          0 1px 3px rgba(30, 20, 16, 0.08), 0 1px 2px rgba(30, 20, 16, 0.06);
+        --shadow:
+          0 4px 16px rgba(30, 20, 16, 0.1), 0 1px 4px rgba(30, 20, 16, 0.06);
+        --shadow-lg:
+          0 10px 40px rgba(30, 20, 16, 0.16), 0 2px 8px rgba(30, 20, 16, 0.08);
+
+        --fs-display: clamp(2.6rem, 5.4vw, 4rem);
+        --fs-h2: clamp(2rem, 3.8vw, 3rem);
+        --fs-h3: clamp(1.2rem, 1.6vw, 1.4rem);
+        --fs-lead: clamp(1.08rem, 1.4vw, 1.28rem);
+        --fs-body: 1.02rem;
+        --fs-small: 0.9rem;
+
+        --max-w: 1120px;
+        --section-pad: 128px 24px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+        font-size: 16px;
+      }
+      body {
+        scroll-behavior: smooth;
+        font-family: var(--ff-body);
+        background: var(--paper);
+        color: var(--ink);
+        font-size: var(--fs-body);
+        line-height: 1.75;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      ul {
+        list-style: none;
+      }
+
+      .container {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .section-pad {
+        padding: var(--section-pad);
+      }
+
+      .eyebrow {
+        font-family: var(--ff-mono);
+        font-size: 0.72rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--brass);
+        margin-bottom: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .eyebrow::before {
+        content: "";
+        width: 22px;
+        height: 1px;
+        background: currentColor;
+        opacity: 0.6;
+      }
+      .eyebrow--light {
+        color: var(--brass-lt);
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--ff-display);
+        line-height: 1.14;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .ornament {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        margin: 0 auto;
+        color: var(--brass);
+      }
+      .ornament::before,
+      .ornament::after {
+        content: "";
+        height: 1px;
+        width: min(120px, 22vw);
+        background: linear-gradient(90deg, transparent, currentColor);
+        opacity: 0.5;
+      }
+      .ornament::after {
+        background: linear-gradient(90deg, currentColor, transparent);
+      }
+      .ornament__mark {
+        font-family: var(--ff-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 1;
+        transform: translateY(-1px);
+      }
+      .ornament--light {
+        color: var(--brass-lt);
+      }
+
+      .lead {
+        font-size: var(--fs-lead);
+        line-height: 1.7;
+        color: var(--ink-soft);
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--ff-body);
+        font-size: 0.9rem;
+        font-weight: 600;
+        padding: 14px 28px;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        border: none;
+        transition: all 0.2s ease;
+        text-decoration: none;
+      }
+      .btn--primary {
+        background: var(--brass);
+        color: var(--ox-dark);
+        box-shadow:
+          0 2px 0 #8b6a18,
+          0 4px 12px rgba(184, 146, 42, 0.35);
+      }
+      .btn--primary:hover {
+        background: var(--brass-lt);
+        transform: translateY(-1px);
+        box-shadow:
+          0 3px 0 #8b6a18,
+          0 6px 18px rgba(184, 146, 42, 0.4);
+      }
+      .btn--primary:active {
+        transform: translateY(0);
+      }
+      .btn--outline {
+        background: transparent;
+        color: var(--paper);
+        border: 1.5px solid rgba(250, 247, 242, 0.35);
+      }
+      .btn--outline:hover {
+        border-color: var(--brass-lt);
+        color: var(--brass-lt);
+      }
+      .btn--outline-dark {
+        background: transparent;
+        color: var(--ox);
+        border: 1.5px solid var(--ox);
+      }
+      .btn--outline-dark:hover {
+        background: var(--ox);
+        color: var(--white);
+      }
+
+      .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: rgba(74, 16, 16, 0.96);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(184, 146, 42, 0.2);
+        padding: 0 24px;
+        transition: box-shadow 0.3s;
+      }
+      .nav.scrolled {
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+      }
+      .nav__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+        gap: 24px;
+      }
+      .nav__logo {
+        font-family: var(--ff-display);
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--paper);
+        white-space: nowrap;
+        line-height: 1.2;
+      }
+      .nav__logo span {
+        color: var(--brass-lt);
+      }
+      .nav__links {
+        display: flex;
+        gap: 28px;
+        align-items: center;
+      }
+      .nav__links a {
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 0.03em;
+        color: rgba(250, 247, 242, 0.7);
+        transition: color 0.2s;
+      }
+      .nav__links a:hover {
+        color: var(--brass-lt);
+      }
+      .nav__cta {
+        flex-shrink: 0;
+      }
+
+      .nav__hamburger {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        flex-direction: column;
+        gap: 5px;
+        padding: 4px;
+      }
+      .nav__hamburger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--paper);
+        border-radius: 2px;
+        transition: all 0.25s;
+      }
+
+      /* Mobile nav */
+      @media (max-width: 768px) {
+        .nav__links {
+          display: none;
+        }
+        .nav__hamburger {
+          display: flex;
+        }
+        .nav__cta {
+          display: none;
+        }
+        .nav__links.open {
+          display: flex;
+          flex-direction: column;
+          gap: 0;
+          position: absolute;
+          top: 64px;
+          left: 0;
+          right: 0;
+          background: var(--ox-dark);
+          border-bottom: 1px solid rgba(184, 146, 42, 0.2);
+          padding: 16px 24px 24px;
+        }
+        .nav__links.open a {
+          padding: 10px 0;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+          color: var(--paper);
+          font-size: 0.9rem;
+        }
+      }
+
+      .hero {
+        background:
+          radial-gradient(
+            120% 80% at 80% -10%,
+            rgba(184, 146, 42, 0.1),
+            transparent 55%
+          ),
+          var(--ox-dark);
+        padding: 156px 24px 96px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero__watermark {
+        position: absolute;
+        right: -3%;
+        top: 50%;
+        transform: translateY(-50%);
+        font-family: var(--ff-display);
+        font-weight: 700;
+        font-style: italic;
+        font-size: clamp(20rem, 42vw, 44rem);
+        line-height: 1;
+        color: rgba(184, 146, 42, 0.05);
+        pointer-events: none;
+        user-select: none;
+        z-index: 0;
+      }
+      @media (max-width: 900px) {
+        .hero__watermark {
+          right: -14%;
+          font-size: 34rem;
+        }
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 31px,
+          rgba(184, 146, 42, 0.06) 31px,
+          rgba(184, 146, 42, 0.06) 32px
+        );
+        pointer-events: none;
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 13%;
+        width: 1px;
+        background: rgba(184, 146, 42, 0.12);
+        pointer-events: none;
+      }
+
+      .hero__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 60px;
+        align-items: start;
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero__pre {
+        font-family: var(--ff-mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--brass);
+        margin-bottom: 20px;
+        display: block;
+      }
+      .hero__h1 {
+        font-size: var(--fs-display);
+        color: var(--paper);
+        line-height: 1.04;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin-bottom: 24px;
+      }
+      .hero__h1 em {
+        color: var(--brass-lt);
+        font-style: italic;
+        position: relative;
+      }
+      .hero__h1 em::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0.06em;
+        height: 3px;
+        border-radius: 3px;
+        background: linear-gradient(90deg, var(--brass), transparent);
+        opacity: 0.5;
+      }
+
+      .hero__sub {
+        font-size: var(--fs-lead);
+        color: rgba(250, 247, 242, 0.78);
+        margin-bottom: 40px;
+        max-width: 36em;
+        line-height: 1.7;
+      }
+      .hero__sub strong {
+        color: var(--paper);
+        font-weight: 600;
+      }
+
+      .hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-bottom: 48px;
+      }
+
+      .hero__strip {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0;
+        border: 1px solid rgba(184, 146, 42, 0.25);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      .hero__strip-item {
+        padding: 16px 14px;
+        text-align: center;
+        border-right: 1px solid rgba(184, 146, 42, 0.15);
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .hero__strip-item:last-child {
+        border-right: none;
+      }
+      .hero__strip-num {
+        font-family: var(--ff-display);
+        font-size: 1.5rem;
+        color: var(--brass-lt);
+        font-weight: 700;
+        line-height: 1;
+        display: block;
+        margin-bottom: 4px;
+      }
+      .hero__strip-label {
+        font-size: 0.68rem;
+        color: rgba(250, 247, 242, 0.55);
+        letter-spacing: 0.06em;
+        line-height: 1.3;
+      }
+
+      /* Hero card — registration / price */
+      .hero__card {
+        background: var(--paper);
+        border-radius: var(--radius-lg);
+        padding: 32px 28px;
+        box-shadow: var(--shadow-lg);
+        border: 1px solid var(--rule);
+        position: relative;
+        top: 0;
+        align-self: start;
+      }
+      .hero__card-badge {
+        display: inline-block;
+        background: var(--ox);
+        color: var(--paper);
+        font-family: var(--ff-mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+      }
+      .hero__card h3 {
+        font-size: 1rem;
+        color: var(--ink-soft);
+        margin-bottom: 6px;
+        font-weight: 500;
+      }
+      .hero__price-old {
+        font-size: 1rem;
+        text-decoration: line-through;
+        color: var(--ink-soft);
+        opacity: 0.6;
+        font-family: var(--ff-mono);
+      }
+      .hero__price {
+        font-family: var(--ff-display);
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--ox);
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .hero__price-note {
+        font-size: 0.75rem;
+        color: var(--ink-soft);
+        margin-bottom: 24px;
+      }
+      .hero__card-list {
+        margin-bottom: 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero__card-list li {
+        font-size: 0.84rem;
+        color: var(--ink-soft);
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .hero__card-list li svg {
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .hero__card .btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.95rem;
+        padding: 16px;
+      }
+      .hero__card-foot {
+        margin-top: 14px;
+        text-align: center;
+        font-size: 0.72rem;
+        color: var(--ink-soft);
+        opacity: 0.75;
+      }
+
+      @media (max-width: 900px) {
+        .hero__inner {
+          grid-template-columns: 1fr;
+        }
+        .hero__card {
+          display: none;
+        }
+        .hero::after {
+          display: none;
+        }
+      }
+      @media (max-width: 560px) {
+        .hero__strip {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .hero__strip-item:nth-child(2) {
+          border-right: none;
+        }
+        .hero__strip-item:nth-child(3) {
+          border-bottom: none;
+        }
+      }
+
+      .trust {
+        background: var(--paper-dk);
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        padding: 56px 24px;
+      }
+      .trust__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px 72px;
+        align-items: center;
+      }
+      .trust__item {
+        text-align: center;
+      }
+      .trust__num {
+        font-family: var(--ff-display);
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--ox);
+        line-height: 1;
+        display: block;
+      }
+      .trust__label {
+        font-size: 0.82rem;
+        color: var(--ink-soft);
+        letter-spacing: 0.05em;
+        margin-top: 8px;
+        text-transform: uppercase;
+      }
+      .trust__divider {
+        width: 1px;
+        height: 52px;
+        background: var(--rule);
+      }
+      @media (max-width: 600px) {
+        .trust__divider {
+          display: none;
+        }
+      }
+
+      .outcomes {
+        padding: var(--section-pad);
+      }
+      .outcomes__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+      .section-header {
+        margin-bottom: 72px;
+      }
+      .section-header h2 {
+        font-size: var(--fs-h2);
+        margin-bottom: 18px;
+        max-width: 18ch;
+      }
+      .section-header p {
+        font-size: var(--fs-lead);
+        color: var(--ink-soft);
+        max-width: 56ch;
+        line-height: 1.7;
+      }
+      .section-header--center {
+        text-align: center;
+        max-width: 660px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .section-header--center h2,
+      .section-header--center p {
+        max-width: none;
+      }
+      .section-header--center .eyebrow {
+        justify-content: center;
+      }
+
+      .outcomes__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        counter-reset: clause;
+      }
+      .benefit-card {
+        background: var(--white);
+        border: 1px solid var(--rule);
+        border-radius: var(--radius);
+        padding: 40px 34px;
+        box-shadow: var(--shadow-sm);
+        transition:
+          transform 0.25s,
+          box-shadow 0.25s;
+        position: relative;
+        overflow: hidden;
+        counter-increment: clause;
+      }
+      .benefit-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--ox), var(--brass));
+        opacity: 0;
+        transition: opacity 0.25s;
+      }
+      .benefit-card::after {
+        content: "§ 0" counter(clause);
+        position: absolute;
+        top: 24px;
+        right: 28px;
+        font-family: var(--ff-mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        color: var(--brass);
+        opacity: 0.6;
+      }
+      .benefit-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+      }
+      .benefit-card:hover::before {
+        opacity: 1;
+      }
+      .benefit-card__icon {
+        width: 52px;
+        height: 52px;
+        border-radius: var(--radius-sm);
+        background: rgba(107, 28, 28, 0.07);
+        border: 1px solid rgba(107, 28, 28, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 24px;
+      }
+      .benefit-card h3 {
+        font-size: var(--fs-h3);
+        margin-bottom: 12px;
+        font-weight: 600;
+      }
+      .benefit-card p {
+        font-size: var(--fs-small);
+        color: var(--ink-soft);
+        line-height: 1.72;
+      }
+
+      @media (max-width: 860px) {
+        .outcomes__grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 520px) {
+        .outcomes__grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .curriculum {
+        background: var(--ox-dark);
+        padding: var(--section-pad);
+        position: relative;
+        overflow: hidden;
+      }
+      .curriculum::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0,
+          transparent 31px,
+          rgba(184, 146, 42, 0.05) 31px,
+          rgba(184, 146, 42, 0.05) 32px
+        );
+        pointer-events: none;
+      }
+      .curriculum__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+      }
+      .curriculum__header {
+        margin-bottom: 72px;
+      }
+      .curriculum__header h2 {
+        color: var(--paper);
+        font-size: var(--fs-h2);
+        margin-bottom: 18px;
+        max-width: 16ch;
+      }
+      .curriculum__header p {
+        color: rgba(250, 247, 242, 0.72);
+        max-width: 56ch;
+        line-height: 1.7;
+        font-size: var(--fs-lead);
+      }
+
+      /* Vertical timeline line */
+      .timeline {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 112px;
+        top: 0;
+        bottom: 0;
+        width: 1px;
+        background: rgba(184, 146, 42, 0.25);
+      }
+
+      .timeline-item {
+        display: grid;
+        grid-template-columns: 112px 1fr;
+        gap: 0;
+        align-items: start;
+        position: relative;
+      }
+      .timeline-item + .timeline-item {
+        margin-top: 0;
+      }
+
+      .timeline-item__aside {
+        padding: 32px 28px 32px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+        position: relative;
+      }
+      /* Timeline dot */
+      .timeline-item__aside::after {
+        content: "";
+        position: absolute;
+        right: -5px;
+        top: 40px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--brass);
+        border: 2px solid var(--ox-dark);
+        box-shadow: 0 0 0 3px rgba(184, 146, 42, 0.25);
+      }
+
+      .timeline-article-num {
+        font-family: var(--ff-mono);
+        font-size: 0.64rem;
+        letter-spacing: 0.16em;
+        color: var(--brass);
+        text-transform: uppercase;
+      }
+      .timeline-months {
+        font-family: var(--ff-display);
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: rgba(250, 247, 242, 0.55);
+      }
+
+      .timeline-item__body {
+        padding: 40px 0 40px 40px;
+        border-bottom: 1px solid rgba(184, 146, 42, 0.1);
+      }
+      .timeline-item:last-child .timeline-item__body {
+        border-bottom: none;
+      }
+
+      .timeline-item__body h3 {
+        font-family: var(--ff-display);
+        font-size: clamp(1.3rem, 2vw, 1.6rem);
+        color: var(--paper);
+        margin-bottom: 16px;
+        font-weight: 600;
+      }
+      .timeline-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        margin-bottom: 16px;
+        font-family: var(--ff-mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.04em;
+        color: var(--brass-lt);
+      }
+      .timeline-meta span {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .timeline-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-top: 18px;
+      }
+      .timeline-tag {
+        font-size: 0.8rem;
+        padding: 6px 14px;
+        border-radius: 20px;
+        border: 1px solid rgba(184, 146, 42, 0.3);
+        color: rgba(250, 247, 242, 0.72);
+        background: rgba(184, 146, 42, 0.06);
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      .timeline-tag:hover {
+        background: rgba(184, 146, 42, 0.14);
+        color: var(--paper);
+      }
+      .timeline-item__body p {
+        font-size: var(--fs-small);
+        color: rgba(250, 247, 242, 0.66);
+        margin-bottom: 0;
+        line-height: 1.78;
+      }
+
+      @media (max-width: 640px) {
+        .timeline::before {
+          left: 0;
+        }
+        .timeline-item {
+          grid-template-columns: 1fr;
+        }
+        .timeline-item__aside {
+          align-items: flex-start;
+          padding: 24px 0 0 16px;
+          flex-direction: row;
+          align-items: center;
+          gap: 12px;
+        }
+        .timeline-item__aside::after {
+          left: -5px;
+          top: 28px;
+          right: auto;
+        }
+        .timeline-item__body {
+          padding: 12px 0 28px 16px;
+        }
+      }
+
+      .contracts {
+        padding: var(--section-pad);
+      }
+      .contracts__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+      .contracts__header {
+        margin-bottom: 20px;
+      }
+      .contracts__subhead {
+        font-size: var(--fs-lead);
+        color: var(--ink-soft);
+        margin-bottom: 48px;
+        max-width: 60ch;
+        line-height: 1.7;
+      }
+
+      .contracts__annex-label {
+        font-family: var(--ff-mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--brass);
+        border-top: 1px solid var(--rule);
+        padding-top: 16px;
+        margin-bottom: 24px;
+      }
+
+      .contracts__grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .contract-chip {
+        font-size: 0.9rem;
+        padding: 12px 18px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--rule);
+        background: var(--white);
+        color: var(--ink-soft);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.2s;
+        cursor: default;
+      }
+      .contract-chip:hover {
+        background: rgba(107, 28, 28, 0.05);
+        border-color: rgba(107, 28, 28, 0.3);
+        color: var(--ox);
+      }
+      .contract-chip svg {
+        flex-shrink: 0;
+      }
+
+      .career {
+        background: var(--paper-dk);
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        padding: var(--section-pad);
+      }
+      .career__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 72px;
+        align-items: start;
+      }
+      .career__left h2 {
+        font-size: var(--fs-h2);
+        margin-bottom: 18px;
+      }
+      .career__left > p {
+        font-size: var(--fs-lead);
+        color: var(--ink-soft);
+        line-height: 1.7;
+        margin-bottom: 40px;
+      }
+
+      .career__list {
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+      .career__item {
+        display: flex;
+        gap: 18px;
+        align-items: flex-start;
+      }
+      .career__item-icon {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        border-radius: var(--radius-sm);
+        background: rgba(107, 28, 28, 0.07);
+        border: 1px solid rgba(107, 28, 28, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .career__item-body h4 {
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+      .career__item-body p {
+        font-size: var(--fs-small);
+        color: var(--ink-soft);
+        line-height: 1.7;
+      }
+
+      .career__right {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .career__callout {
+        background: var(--ox-dark);
+        border-radius: var(--radius);
+        padding: 32px 28px;
+        color: var(--paper);
+        position: relative;
+        overflow: hidden;
+      }
+      .career__callout::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0,
+          transparent 31px,
+          rgba(184, 146, 42, 0.07) 31px,
+          rgba(184, 146, 42, 0.07) 32px
+        );
+        pointer-events: none;
+      }
+      .career__callout-inner {
+        position: relative;
+        z-index: 1;
+      }
+      .career__callout .eyebrow {
+        color: var(--brass-lt);
+        margin-bottom: 12px;
+      }
+      .career__callout h3 {
+        font-size: 1.6rem;
+        color: var(--paper);
+        margin-bottom: 12px;
+        line-height: 1.2;
+      }
+      .career__callout p {
+        font-size: var(--fs-small);
+        color: rgba(250, 247, 242, 0.72);
+        line-height: 1.72;
+      }
+
+      .career__stat-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .career__stat {
+        background: var(--white);
+        border: 1px solid var(--rule);
+        border-radius: var(--radius);
+        padding: 22px 20px;
+        box-shadow: var(--shadow-sm);
+      }
+      .career__stat-num {
+        font-family: var(--ff-display);
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--ox);
+        display: block;
+        line-height: 1;
+      }
+      .career__stat-label {
+        font-size: 0.75rem;
+        color: var(--ink-soft);
+        margin-top: 4px;
+      }
+
+      @media (max-width: 820px) {
+        .career__inner {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+      }
+
+      .audience {
+        padding: var(--section-pad);
+      }
+      .audience__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+      .audience__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        margin-top: 56px;
+      }
+      .audience-card {
+        background: var(--white);
+        border: 1px solid var(--rule);
+        border-radius: var(--radius);
+        padding: 36px 28px;
+        box-shadow: var(--shadow-sm);
+        text-align: center;
+        transition:
+          transform 0.25s,
+          box-shadow 0.25s;
+      }
+      .audience-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+      }
+      .audience-card__icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: rgba(107, 28, 28, 0.06);
+        border: 1px solid rgba(107, 28, 28, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+      }
+      .audience-card h3 {
+        font-size: 1.08rem;
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+      .audience-card p {
+        font-size: var(--fs-small);
+        color: var(--ink-soft);
+        line-height: 1.7;
+      }
+
+      @media (max-width: 860px) {
+        .audience__grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 480px) {
+        .audience__grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .testimonials {
+        background: var(--paper-dk);
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        padding: var(--section-pad);
+      }
+      .testimonials__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+      .rating-callout {
+        background: var(--ox);
+        border-radius: var(--radius);
+        padding: 32px 36px;
+        color: var(--paper);
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        margin-bottom: 48px;
+        flex-wrap: wrap;
+      }
+      .rating-callout__num {
+        font-family: var(--ff-display);
+        font-size: 4rem;
+        font-weight: 700;
+        line-height: 1;
+        color: var(--brass-lt);
+        flex-shrink: 0;
+      }
+      .rating-callout__detail h3 {
+        font-size: 1.2rem;
+        margin-bottom: 6px;
+      }
+      .rating-callout__detail p {
+        font-size: 0.88rem;
+        color: rgba(250, 247, 242, 0.7);
+        line-height: 1.65;
+      }
+      .stars {
+        display: flex;
+        gap: 4px;
+        margin-bottom: 6px;
+      }
+
+      .testimonials__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+      }
+      .tcard {
+        background: var(--white);
+        border: 1px solid var(--rule);
+        border-radius: var(--radius);
+        padding: 36px 30px;
+        box-shadow: var(--shadow-sm);
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        position: relative;
+      }
+      .tcard::before {
+        content: "\201C";
+        position: absolute;
+        top: 10px;
+        right: 24px;
+        font-family: var(--ff-display);
+        font-size: 4rem;
+        line-height: 1;
+        color: rgba(107, 28, 28, 0.1);
+      }
+      .tcard__quote {
+        font-size: 1rem;
+        color: var(--ink);
+        line-height: 1.78;
+        font-style: italic;
+        flex: 1;
+        border-left: 3px solid var(--brass);
+        padding-left: 18px;
+      }
+      .tcard__author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .tcard__avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(107, 28, 28, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--ff-display);
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--ox);
+        flex-shrink: 0;
+      }
+      .tcard__author-info h4 {
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+      .tcard__author-info p {
+        font-size: 0.8rem;
+        color: var(--ink-soft);
+      }
+
+      @media (max-width: 820px) {
+        .testimonials__grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .pricing {
+        padding: var(--section-pad);
+      }
+      .pricing__inner {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      .pricing__card {
+        background: var(--white);
+        border: 2px solid var(--ox);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+      }
+      .pricing__card-header {
+        background: var(--ox-dark);
+        padding: 32px 36px;
+        position: relative;
+        overflow: hidden;
+      }
+      .pricing__card-header::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0,
+          transparent 31px,
+          rgba(184, 146, 42, 0.08) 31px,
+          rgba(184, 146, 42, 0.08) 32px
+        );
+        pointer-events: none;
+      }
+      .pricing__card-header-inner {
+        position: relative;
+        z-index: 1;
+      }
+      .pricing__card-header h2 {
+        font-size: 1.4rem;
+        color: var(--paper);
+        margin-bottom: 4px;
+      }
+      .pricing__card-header p {
+        font-size: 0.85rem;
+        color: rgba(250, 247, 242, 0.6);
+      }
+      .pricing__amounts {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        margin-top: 20px;
+      }
+      .pricing__old {
+        font-family: var(--ff-mono);
+        font-size: 1.1rem;
+        color: rgba(250, 247, 242, 0.4);
+        text-decoration: line-through;
+      }
+      .pricing__new {
+        font-family: var(--ff-display);
+        font-size: 3rem;
+        font-weight: 700;
+        color: var(--brass-lt);
+        line-height: 1;
+      }
+      .pricing__save {
+        background: var(--brass);
+        color: var(--ox-dark);
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 20px;
+        letter-spacing: 0.04em;
+        align-self: center;
+      }
+
+      .pricing__card-body {
+        padding: 36px;
+      }
+      .pricing__includes-label {
+        font-family: var(--ff-mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-bottom: 20px;
+        display: block;
+      }
+      .pricing__list {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+        margin-bottom: 32px;
+      }
+      .pricing__list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+      }
+      .pricing__list li svg {
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .pricing__list li strong {
+        color: var(--ink);
+      }
+
+      .pricing__urgency {
+        background: rgba(107, 28, 28, 0.06);
+        border: 1px solid rgba(107, 28, 28, 0.15);
+        border-radius: var(--radius-sm);
+        padding: 12px 16px;
+        font-size: 0.82rem;
+        color: var(--ox);
+        margin-bottom: 24px;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .pricing__card .btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 1rem;
+        padding: 18px;
+      }
+      .pricing__footer {
+        margin-top: 14px;
+        text-align: center;
+        font-size: 0.76rem;
+        color: var(--ink-soft);
+      }
+
+      .faq {
+        background: var(--paper-dk);
+        border-top: 1px solid var(--rule);
+        padding: var(--section-pad);
+      }
+      .faq__inner {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .faq__header {
+        margin-bottom: 56px;
+      }
+      .faq__header h2 {
+        font-size: var(--fs-h2);
+        margin-bottom: 14px;
+      }
+      .faq__header p {
+        font-size: var(--fs-lead);
+        color: var(--ink-soft);
+      }
+
+      .faq__list {
+        display: flex;
+        flex-direction: column;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--rule);
+      }
+      .faq-item:first-child {
+        border-top: 1px solid var(--rule);
+      }
+
+      .faq-item__btn {
+        width: 100%;
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 26px 4px;
+        gap: 20px;
+        text-align: left;
+      }
+      .faq-item__q {
+        font-family: var(--ff-display);
+        font-size: 1.15rem;
+        color: var(--ink);
+        font-weight: 600;
+        line-height: 1.35;
+      }
+      .faq-item__icon {
+        flex-shrink: 0;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        border: 1.5px solid var(--rule);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.25s;
+        color: var(--ox);
+      }
+      .faq-item.open .faq-item__icon {
+        background: var(--ox);
+        border-color: var(--ox);
+        color: var(--paper);
+        transform: rotate(45deg);
+      }
+      .faq-item__body {
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.4s ease,
+          padding 0.3s ease;
+      }
+      .faq-item.open .faq-item__body {
+        max-height: 600px;
+      }
+      .faq-item__body p {
+        font-size: var(--fs-small);
+        color: var(--ink-soft);
+        line-height: 1.8;
+        padding: 0 44px 28px 4px;
+      }
+
+      .cta-band {
+        background: var(--ox-dark);
+        padding: 96px 24px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .cta-band::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0,
+          transparent 31px,
+          rgba(184, 146, 42, 0.06) 31px,
+          rgba(184, 146, 42, 0.06) 32px
+        );
+        pointer-events: none;
+      }
+      .cta-band::after {
+        content: "IN WITNESS WHEREOF, the parties have enrolled as set forth below.";
+        position: absolute;
+        bottom: 28px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-family: var(--ff-mono);
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: rgba(184, 146, 42, 0.25);
+        white-space: nowrap;
+      }
+
+      .cta-band__inner {
+        max-width: 660px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+      }
+      .cta-seal {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 28px;
+        display: block;
+      }
+      .cta-seal .seal-rotate {
+        transform-origin: 60px 60px;
+        animation: seal-spin 60s linear infinite;
+      }
+      @keyframes seal-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .cta-band h2 {
+        font-size: clamp(2rem, 4.5vw, 3rem);
+        color: var(--paper);
+        margin-bottom: 16px;
+        line-height: 1.15;
+      }
+      .cta-band h2 em {
+        color: var(--brass-lt);
+        font-style: italic;
+      }
+      .cta-band p {
+        font-size: var(--fs-lead);
+        color: rgba(250, 247, 242, 0.72);
+        margin-bottom: 44px;
+        line-height: 1.7;
+        max-width: 52ch;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .cta-band__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        justify-content: center;
+      }
+
+      .footer {
+        background: #1a0a0a;
+        padding: 48px 24px 32px;
+        border-top: 1px solid rgba(184, 146, 42, 0.15);
+      }
+      .footer__inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: 48px;
+      }
+      .footer__logo {
+        font-family: var(--ff-display);
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--paper);
+        margin-bottom: 10px;
+        display: block;
+      }
+      .footer__logo span {
+        color: var(--brass);
+      }
+      .footer__tagline {
+        font-size: 0.82rem;
+        color: rgba(250, 247, 242, 0.4);
+        line-height: 1.65;
+        max-width: 260px;
+      }
+      .footer__col h4 {
+        font-family: var(--ff-mono);
+        font-size: 0.65rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--brass);
+        margin-bottom: 16px;
+      }
+      .footer__col ul {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .footer__col ul a {
+        font-size: 0.83rem;
+        color: rgba(250, 247, 242, 0.5);
+        transition: color 0.2s;
+      }
+      .footer__col ul a:hover {
+        color: var(--brass-lt);
+      }
+      .footer__contact-item {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        font-size: 0.83rem;
+        color: rgba(250, 247, 242, 0.5);
+        margin-bottom: 10px;
+      }
+      .footer__contact-item svg {
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .footer__bottom {
+        max-width: var(--max-w);
+        margin: 40px auto 0;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 0.75rem;
+        color: rgba(250, 247, 242, 0.3);
+      }
+
+      @media (max-width: 700px) {
+        .footer__inner {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .footer__bottom {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--brass);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="nav"
+      id="main-nav"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav__inner">
+        <a class="nav__logo" href="#" aria-label="Lawctopus Law School home">
+          Lawctopus <span>Law School</span>
+        </a>
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#outcomes">Outcomes</a></li>
+          <li><a href="#freelancing">Freelancing</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a
+          href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+          class="btn btn--primary nav__cta"
+          target="_blank"
+          rel="noopener"
+          >Enroll Now →</a
+        >
+        <button
+          class="nav__hamburger"
+          id="nav-hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero" aria-label="Course introduction">
+      <span class="hero__watermark" aria-hidden="true">§</span>
+      <div class="hero__inner">
+        <!-- Left: copy -->
+        <div class="hero__copy">
+          <span class="hero__pre"
+            >Expert-Level · 6-Month Live Online Course</span
+          >
+          <h1 class="hero__h1">
+            Master Contract<br />Drafting &amp;<br /><em>Freelancing</em>
+          </h1>
+          <p class="hero__sub">
+            Learn to draft <strong>24+ high-demand agreements</strong> across
+            Real Estate, IPR, Corporate, and International law — over six months
+            and <strong>54 live sessions</strong> with practising industry
+            experts. Then turn that skill into a billable, location-independent
+            income.
+          </p>
+          <div class="hero__actions">
+            <a
+              href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener"
+            >
+              Enroll &amp; Start Drafting →
+            </a>
+            <a href="#curriculum" class="btn btn--outline">View Curriculum</a>
+          </div>
+          <!-- Trust strip -->
+          <div class="hero__strip" role="list" aria-label="Course highlights">
+            <div class="hero__strip-item" role="listitem">
+              <span class="hero__strip-num">54</span>
+              <span class="hero__strip-label">Live Sessions</span>
+            </div>
+            <div class="hero__strip-item" role="listitem">
+              <span class="hero__strip-num">24+</span>
+              <span class="hero__strip-label">Contracts Drafted</span>
+            </div>
+            <div class="hero__strip-item" role="listitem">
+              <span class="hero__strip-num">9/10</span>
+              <span class="hero__strip-label">Batch Rating</span>
+            </div>
+            <div class="hero__strip-item" role="listitem">
+              <span class="hero__strip-num">∞</span>
+              <span class="hero__strip-label">Lifetime Access</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: pricing card -->
+        <aside class="hero__card" aria-label="Enrollment pricing">
+          <span class="hero__card-badge">Limited Seats — July Batch</span>
+          <h3>6-Month Expert Course</h3>
+          <span class="hero__price-old">₹60,000</span>
+          <div class="hero__price">₹24,999</div>
+          <p class="hero__price-note">Save ₹35,001 · All taxes included</p>
+          <ul class="hero__card-list" role="list">
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              54 LIVE sessions with industry experts
+            </li>
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Draft 24+ agreements hands-on
+            </li>
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Personalised feedback on 10 assignments
+            </li>
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Upwork &amp; freelancing training included
+            </li>
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Bi-monthly 1:1 career coaching sessions
+            </li>
+            <li>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="8" fill="rgba(107,28,28,.12)" />
+                <path
+                  d="M5 8l2 2 4-4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Lifetime access to all materials
+            </li>
+          </ul>
+          <a
+            href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener"
+            >Reserve My Seat →</a
+          >
+          <p class="hero__card-foot">
+            🔒 Secure payment · Completion certificate issued by LLS
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust" aria-label="Social proof statistics">
+      <div class="trust__inner">
+        <div class="trust__item reveal">
+          <span class="trust__num">20,000+</span>
+          <div class="trust__label">Learners Taught</div>
+        </div>
+        <div class="trust__divider" aria-hidden="true"></div>
+        <div class="trust__item reveal">
+          <span class="trust__num"
+            >93.2<small style="font-size: 1rem">/100</small></span
+          >
+          <div class="trust__label">Average Course Rating</div>
+        </div>
+        <div class="trust__divider" aria-hidden="true"></div>
+        <div class="trust__item reveal">
+          <span class="trust__num">1,000+</span>
+          <div class="trust__label">Verified Reviews</div>
+        </div>
+        <div class="trust__divider" aria-hidden="true"></div>
+        <div class="trust__item reveal">
+          <span class="trust__num">15 Yrs</span>
+          <div class="trust__label">Lawctopus Legacy</div>
+        </div>
+        <div class="trust__divider" aria-hidden="true"></div>
+        <div class="trust__item reveal">
+          <span class="trust__num">9/10</span>
+          <div class="trust__label">Latest Batch Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="outcomes section-pad"
+      id="outcomes"
+      aria-labelledby="outcomes-heading"
+    >
+      <div class="outcomes__inner">
+        <div class="section-header reveal">
+          <span class="eyebrow">What You'll Achieve</span>
+          <h2 id="outcomes-heading">Six months. Career-defining outcomes.</h2>
+          <p>
+            Every session, assignment, and coaching call is designed to produce
+            one thing: a contract drafting expert who can draft, negotiate, and
+            monetise their skills from day one.
+          </p>
+        </div>
+
+        <div class="outcomes__grid">
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path
+                  d="M4 4h14v14H4z"
+                  stroke="#6B1C1C"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 11h6M8 8h6M8 14h4"
+                  stroke="#6B1C1C"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Draft 24+ Real Agreements</h3>
+            <p>
+              Hands-on drafting across Real Estate, IPR, Corporate, and
+              International law. You leave with a portfolio of professionally
+              structured contracts — not templates.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <circle
+                  cx="11"
+                  cy="11"
+                  r="8"
+                  stroke="#6B1C1C"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M11 7v4l3 2"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Save 4 Years of Your Career</h3>
+            <p>
+              Learn in 6 months what a practising lawyer typically takes 4–5
+              years to accumulate — through structured live training from
+              experts who've actually used these contracts.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path
+                  d="M3 17l4-4 4 4 8-8"
+                  stroke="#6B1C1C"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Land Your First Upwork Client</h3>
+            <p>
+              Get Upwork freelancing training from a top-rated expert. Build
+              your profile, receive direct opportunities, and confidently handle
+              your first client within the course duration.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path
+                  d="M11 3l2 5h5l-4 3 2 5-5-3-5 3 2-5-4-3h5z"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Personalised Feedback on 10 Drafts</h3>
+            <p>
+              Submit 10 full contract assignments and receive detailed,
+              individual feedback from faculty. These fine-tuned drafts go
+              directly into your Upwork portfolio.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path
+                  d="M7 11l3 3 5-6"
+                  stroke="#6B1C1C"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <rect
+                  x="3"
+                  y="3"
+                  width="16"
+                  height="16"
+                  rx="2"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </div>
+            <h3>Certified by Lawctopus Law School</h3>
+            <p>
+              Earn a Completion Certificate on finishing the course and a Merit
+              Certificate if you rank among top performers — credentials that
+              hold real weight in legal hiring.
+            </p>
+          </div>
+          <div class="benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                <path
+                  d="M19 11c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8"
+                  stroke="#6B1C1C"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M14 3l5 5-5 5"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Lifetime Access to All Materials</h3>
+            <p>
+              Every recorded lecture, reading resource, expert draft, and
+              live-session recording is yours permanently — revisit anything,
+              anytime, at any stage of your career.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="curriculum"
+      id="curriculum"
+      aria-labelledby="curriculum-heading"
+    >
+      <div class="curriculum__inner">
+        <div class="curriculum__header reveal">
+          <span class="eyebrow eyebrow--light">Course Structure</span>
+          <h2 id="curriculum-heading">Six Articles. One Expert Drafter.</h2>
+          <p>
+            The curriculum is structured as six progressive chapters, each
+            building on the last — from drafting fundamentals to the most
+            complex commercial agreements in practice.
+          </p>
+        </div>
+
+        <div class="timeline" role="list">
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-item__aside">
+              <span class="timeline-article-num">Art. I–II</span>
+              <span class="timeline-months">Mo. 1–2</span>
+            </div>
+            <div class="timeline-item__body">
+              <h3>
+                Introduction to Advanced Contracts &amp; Basic Negotiation
+                Skills
+              </h3>
+              <div class="timeline-meta">
+                <span>◦ 18 live sessions</span>
+                <span>◦ 3 contracts drafted</span>
+                <span>◦ 2 assignments reviewed</span>
+              </div>
+              <p>
+                You start from first principles — the elements of a valid
+                contract, pre-contractual instruments (LOIs, term sheets, MOUs),
+                and the anatomy of a well-drafted agreement clause by clause.
+                You'll learn how operative provisions, representations,
+                indemnities, and boilerplate fit together, and why each is
+                worded the way it is. By the end of Month 2 you'll have reviewed
+                and independently redrafted a real sale deed, and run your first
+                guided negotiation exercise.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Contract fundamentals</span>
+                <span class="timeline-tag">Operative clauses</span>
+                <span class="timeline-tag">Pre-contractual instruments</span>
+                <span class="timeline-tag">Sale deed redraft (assignment)</span>
+                <span class="timeline-tag">Basic negotiation skills</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-item__aside">
+              <span class="timeline-article-num">Art. III</span>
+              <span class="timeline-months">Mo. 3</span>
+            </div>
+            <div class="timeline-item__body">
+              <h3>
+                Common Agreements, International Agreements &amp; Advanced
+                Negotiation
+              </h3>
+              <div class="timeline-meta">
+                <span>◦ 9 live sessions</span>
+                <span>◦ 5 contracts drafted</span>
+                <span>◦ 2 assignments reviewed</span>
+              </div>
+              <p>
+                You move into the contracts most frequently encountered in
+                everyday practice — NDAs, employment agreements, and loan
+                agreements — then extend into cross-border instruments, learning
+                how governing-law, jurisdiction, and dispute-resolution clauses
+                interact across legal systems. The negotiation track steps up
+                too: you'll practise allocating risk, drafting fallback
+                positions, and protecting your client when the other side holds
+                leverage.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">NDAs</span>
+                <span class="timeline-tag">Employment Agreements</span>
+                <span class="timeline-tag">Loan Agreements</span>
+                <span class="timeline-tag">International contracts</span>
+                <span class="timeline-tag">Advanced negotiation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-item__aside">
+              <span class="timeline-article-num">Art. IV</span>
+              <span class="timeline-months">Mo. 4</span>
+            </div>
+            <div class="timeline-item__body">
+              <h3>IP, Technology Agreements &amp; Website Terms</h3>
+              <div class="timeline-meta">
+                <span>◦ 9 live sessions</span>
+                <span>◦ 5 contracts drafted</span>
+                <span>◦ 2 assignments reviewed</span>
+              </div>
+              <p>
+                One of the highest-value practice areas in the market. You'll
+                draft trademark licences, copyright assignments, software and
+                SaaS agreements, and website terms &amp; privacy policies — the
+                contracts that tech companies, startups, and agencies need most
+                urgently and pay a premium for. You'll learn how to handle IP
+                ownership, licence scope, data protection obligations, and
+                limitation-of-liability clauses that genuinely hold up.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Trademark Licensing</span>
+                <span class="timeline-tag">Copyright Assignment</span>
+                <span class="timeline-tag">Software / SaaS Agreements</span>
+                <span class="timeline-tag"
+                  >Website Terms &amp; Privacy Policies</span
+                >
+                <span class="timeline-tag">Technology contracts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-item__aside">
+              <span class="timeline-article-num">Art. V</span>
+              <span class="timeline-months">Mo. 5</span>
+            </div>
+            <div class="timeline-item__body">
+              <h3>Real Estate Agreements</h3>
+              <div class="timeline-meta">
+                <span>◦ 9 live sessions</span>
+                <span>◦ 5 contracts drafted</span>
+                <span>◦ 2 assignments reviewed</span>
+              </div>
+              <p>
+                Among the largest and most heavily negotiated contracts in the
+                Indian market. You'll draft and analyse agreements from both the
+                buyer's and the developer's perspective — across residential,
+                commercial, and development projects — and learn the
+                title-diligence, stamp-duty, and registration considerations
+                that decide whether a deal is enforceable. This is the module
+                that turns a generalist into someone a property practice will
+                actually pay for.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Sale Deeds</span>
+                <span class="timeline-tag">Leave &amp; License Agreements</span>
+                <span class="timeline-tag">Development Agreements</span>
+                <span class="timeline-tag">Power of Attorney</span>
+                <span class="timeline-tag">Real estate due diligence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-item__aside">
+              <span class="timeline-article-num">Art. VI</span>
+              <span class="timeline-months">Mo. 6</span>
+            </div>
+            <div class="timeline-item__body">
+              <h3>Business-Related Agreements</h3>
+              <div class="timeline-meta">
+                <span>◦ 9 live sessions</span>
+                <span>◦ 6 contracts drafted</span>
+                <span>◦ 2 assignments reviewed</span>
+              </div>
+              <p>
+                You close with the complex commercial instruments that define
+                M&amp;A, venture deals, and corporate partnerships — master
+                service agreements, shareholders agreements, joint ventures, and
+                term sheets. These are the contracts that top law firms and
+                in-house legal teams handle daily, where a single mis-drafted
+                clause can carry seven-figure consequences. By the final session
+                you'll be assembling them confidently, end to end.
+              </p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Master Service Agreements</span>
+                <span class="timeline-tag">Shareholders Agreements</span>
+                <span class="timeline-tag">Joint Venture Agreements</span>
+                <span class="timeline-tag">E-contracts</span>
+                <span class="timeline-tag">MOUs &amp; Term Sheets</span>
+                <span class="timeline-tag">Gift Deed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /timeline -->
+      </div>
+    </section>
+
+    <section class="contracts" aria-labelledby="contracts-heading">
+      <div class="contracts__inner">
+        <div class="contracts__header reveal">
+          <span class="eyebrow">Complete Drafting Portfolio</span>
+          <h2 id="contracts-heading">24+ agreements you'll learn to draft</h2>
+        </div>
+        <p class="contracts__subhead reveal">
+          Every contract listed below is taught through a live session, followed
+          by a guided drafting exercise. You'll understand not just what each
+          clause says, but why it's drafted the way it is.
+        </p>
+        <div class="contracts__annex-label" aria-hidden="true">
+          Schedule A — Agreement Types
+        </div>
+        <div class="contracts__grid reveal" role="list">
+          <!-- Each chip -->
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Non-Disclosure Agreement (NDA)</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Master Service Agreement (MSA)</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Employment Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Shareholders Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Joint Venture Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Power of Attorney</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Sale Deed</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Leave &amp; License Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Trademark Licensing Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Copyright Assignment</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Software / SaaS Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Website Terms &amp; Conditions</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >International Agreements</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Loan Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Facility Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Partnership Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Memorandum of Association</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Gift Deed</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Development Agreement</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >E-contracts</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >MOU &amp; Term Sheets</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Cover Letters (for freelancing)</span
+          >
+          <span class="contract-chip" role="listitem"
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="2"
+                y="1"
+                width="10"
+                height="12"
+                rx="1"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M4 5h6M4 7h6M4 9h4"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >Privacy Policy &amp; Data Agreements</span
+          >
+          <span
+            class="contract-chip"
+            role="listitem"
+            style="
+              background: rgba(107, 28, 28, 0.05);
+              border-style: dashed;
+              color: var(--ox);
+            "
+            ><svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="7"
+                cy="7"
+                r="5.5"
+                stroke="#6B1C1C"
+                stroke-width="1.2"
+              />
+              <path
+                d="M7 5v2l1.5 1.5"
+                stroke="#6B1C1C"
+                stroke-width="1"
+                stroke-linecap="round"
+              /></svg
+            >+ More added each batch</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="career" id="freelancing" aria-labelledby="career-heading">
+      <div class="career__inner">
+        <div class="career__left">
+          <span class="eyebrow">Freelancing &amp; Career Support</span>
+          <h2 id="career-heading">Don't just learn to draft. Learn to earn.</h2>
+          <p>
+            Most legal courses stop at the law. This one goes further. Embedded
+            inside the 6-month curriculum is a full freelancing and career
+            development track — so you can convert your drafting skill into
+            income while you're still learning.
+          </p>
+
+          <div class="career__list" role="list">
+            <div class="career__item reveal" role="listitem">
+              <div class="career__item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="7"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M6 9l2 2 4-4"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="career__item-body">
+                <h4>Upwork Training from a Top-Rated Expert</h4>
+                <p>
+                  Advanced tips, proposal writing, profile optimisation, and
+                  pricing strategy — plus direct introductions to opportunities
+                  on the platform.
+                </p>
+              </div>
+            </div>
+            <div class="career__item reveal" role="listitem">
+              <div class="career__item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="7"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M6 9l2 2 4-4"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="career__item-body">
+                <h4>Fiverr, LinkedIn &amp; Networking Skills</h4>
+                <p>
+                  Build a standout LinkedIn profile with live expert feedback,
+                  learn Fiverr as a second income channel, and master the
+                  networking habits that lead to referrals.
+                </p>
+              </div>
+            </div>
+            <div class="career__item reveal" role="listitem">
+              <div class="career__item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="7"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M6 9l2 2 4-4"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="career__item-body">
+                <h4>Bi-Monthly 1:1 Career Coaching</h4>
+                <p>
+                  30–45-minute personal sessions with LLS founders and faculty —
+                  covering CV feedback, interview prep, freelancing
+                  accountability, and career clarity.
+                </p>
+              </div>
+            </div>
+            <div class="career__item reveal" role="listitem">
+              <div class="career__item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="7"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M6 9l2 2 4-4"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="career__item-body">
+                <h4>Cover Letter &amp; CV Drafting with Feedback</h4>
+                <p>
+                  Draft a cover letter for your dream job or internship and get
+                  personal feedback from faculty — one of the most underrated
+                  yet high-impact exercises in the course.
+                </p>
+              </div>
+            </div>
+            <div class="career__item reveal" role="listitem">
+              <div class="career__item-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="7"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                  />
+                  <path
+                    d="M6 9l2 2 4-4"
+                    stroke="#6B1C1C"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="career__item-body">
+                <h4>Salary &amp; Client Negotiation Skills</h4>
+                <p>
+                  Negotiation isn't just for M&amp;A. You'll learn to negotiate
+                  your salary, freelance project scope, and retainer terms —
+                  skills that compound throughout your career.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="career__right">
+          <div class="career__callout reveal">
+            <div class="career__callout-inner">
+              <span class="eyebrow eyebrow--light">What Drafting Earns</span>
+              <h3>A single contract can fetch ₹5,000 to ₹5,00,000.</h3>
+              <p>
+                Top law firms and independent practitioners regularly charge
+                clients lakhs for complex commercial agreements — because of the
+                precision and judgment involved. You'll learn exactly what makes
+                the difference between a ₹5,000 draft and a ₹5,00,000 one.
+              </p>
+            </div>
+          </div>
+          <div class="career__stat-row reveal">
+            <div class="career__stat">
+              <span class="career__stat-num">10</span>
+              <div class="career__stat-label">
+                Personalised contract assignment reviews
+              </div>
+            </div>
+            <div class="career__stat">
+              <span class="career__stat-num">3×</span>
+              <div class="career__stat-label">
+                Career coaching sessions across 6 months
+              </div>
+            </div>
+            <div class="career__stat">
+              <span class="career__stat-num">∞</span>
+              <div class="career__stat-label">
+                Lifetime access to session recordings &amp; drafts
+              </div>
+            </div>
+            <div class="career__stat">
+              <span class="career__stat-num">2</span>
+              <div class="career__stat-label">
+                Freelancing platforms trained for (Upwork + Fiverr)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" aria-labelledby="audience-heading">
+      <div class="audience__inner">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Who This Is For</span>
+          <h2 id="audience-heading">
+            Built for anyone serious about contract drafting
+          </h2>
+        </div>
+        <div class="ornament reveal" aria-hidden="true">
+          <span class="ornament__mark">§</span>
+        </div>
+        <div class="audience__grid" role="list">
+          <div class="audience-card reveal" role="listitem">
+            <div class="audience-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3C10.3 3 9 4.3 9 6s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3z"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Law Students</h3>
+            <p>
+              3rd year and above who want to graduate with a marketable,
+              billable skill before their first job.
+            </p>
+          </div>
+          <div class="audience-card reveal" role="listitem">
+            <div class="audience-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect
+                  x="4"
+                  y="6"
+                  width="16"
+                  height="12"
+                  rx="2"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M8 6V5a4 4 0 018 0v1"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M12 12v.01"
+                  stroke="#6B1C1C"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Young Lawyers</h3>
+            <p>
+              0–5 years of PQE who want to deepen drafting expertise and build a
+              parallel freelancing income stream.
+            </p>
+          </div>
+          <div class="audience-card reveal" role="listitem">
+            <div class="audience-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M3 21h18M3 7h18M3 14h18"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M7 7v14M17 7v14"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>In-House &amp; Compliance</h3>
+            <p>
+              Professionals who review contracts daily but want to sharpen their
+              independent drafting skills and vocabulary.
+            </p>
+          </div>
+          <div class="audience-card reveal" role="listitem">
+            <div class="audience-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="9"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M12 7v5l3 3"
+                  stroke="#6B1C1C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Freelancers &amp; Entrepreneurs</h3>
+            <p>
+              Anyone who wants a location-independent legal career or to protect
+              their own business with well-drafted agreements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="testimonials"
+      id="testimonials"
+      aria-labelledby="testimonials-heading"
+    >
+      <div class="testimonials__inner">
+        <div class="section-header reveal">
+          <span class="eyebrow">What Learners Say</span>
+          <h2 id="testimonials-heading">
+            Rated 9 out of 10 by the latest batch
+          </h2>
+        </div>
+
+        <!-- Big rating callout -->
+        <div
+          class="rating-callout reveal"
+          role="region"
+          aria-label="Overall course rating"
+        >
+          <div class="rating-callout__num" aria-label="9 out of 10">9/10</div>
+          <div class="rating-callout__detail">
+            <div class="stars" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="#D4A843">
+                <path
+                  d="M9 1l2.5 5 5.5.8-4 3.9.9 5.5L9 13.6l-4.9 2.6.9-5.5L1 7.8l5.5-.8z"
+                />
+              </svg>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="#D4A843">
+                <path
+                  d="M9 1l2.5 5 5.5.8-4 3.9.9 5.5L9 13.6l-4.9 2.6.9-5.5L1 7.8l5.5-.8z"
+                />
+              </svg>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="#D4A843">
+                <path
+                  d="M9 1l2.5 5 5.5.8-4 3.9.9 5.5L9 13.6l-4.9 2.6.9-5.5L1 7.8l5.5-.8z"
+                />
+              </svg>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="#D4A843">
+                <path
+                  d="M9 1l2.5 5 5.5.8-4 3.9.9 5.5L9 13.6l-4.9 2.6.9-5.5L1 7.8l5.5-.8z"
+                />
+              </svg>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="#D4A843">
+                <path
+                  d="M9 1l2.5 5 5.5.8-4 3.9.9 5.5L9 13.6l-4.9 2.6.9-5.5L1 7.8l5.5-.8z"
+                />
+              </svg>
+            </div>
+            <h3>Dec–May 2026 Batch · Verified Learner Ratings</h3>
+            <p>
+              Over 1,000 students have rated Lawctopus Law School courses.
+              Average rating across all courses: 93.2/100. The testimonials
+              below are representative of actual learner feedback from recent
+              batches.
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial cards -->
+        <div class="testimonials__grid">
+          <div class="tcard reveal">
+            <p class="tcard__quote">
+              The live sessions were incredibly interactive — every clause was
+              explained from both a legal and a practical business perspective.
+              I was able to draft NDA agreements for my internship within two
+              months of joining, and my supervisor was genuinely impressed.
+            </p>
+            <div class="tcard__author">
+              <div class="tcard__avatar" aria-hidden="true">P</div>
+              <div class="tcard__author-info">
+                <h4>Priya S.</h4>
+                <p>4th Year Law Student, Maharashtra</p>
+              </div>
+            </div>
+          </div>
+          <div class="tcard reveal">
+            <p class="tcard__quote">
+              I joined as a freshly enrolled advocate with almost no drafting
+              experience. Six months later, I have a live Upwork profile, three
+              completed client projects, and a much clearer sense of where my
+              legal career is heading. The faculty's patience with detailed
+              questions made all the difference.
+            </p>
+            <div class="tcard__author">
+              <div class="tcard__avatar" aria-hidden="true">R</div>
+              <div class="tcard__author-info">
+                <h4>Rahul M.</h4>
+                <p>Advocate, 1 Year PQE, Delhi</p>
+              </div>
+            </div>
+          </div>
+          <div class="tcard reveal">
+            <p class="tcard__quote">
+              What I appreciated most was that no question was ever treated as
+              silly. The curriculum covered agreements I'd only read about in
+              textbooks — drafting Joint Venture Agreements and Shareholders
+              Agreements in a live session context was a completely different
+              experience. This course significantly improved how I approach
+              contract review at work.
+            </p>
+            <div class="tcard__author">
+              <div class="tcard__avatar" aria-hidden="true">A</div>
+              <div class="tcard__author-info">
+                <h4>Ananya K.</h4>
+                <p>Legal Associate, In-house Counsel, Bengaluru</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p
+          style="
+            margin-top: 24px;
+            font-size: 0.75rem;
+            color: var(--ink-soft);
+            text-align: center;
+            opacity: 0.7;
+          "
+        >
+          * Testimonials are representative of verified learner feedback.
+          Individual names have been abbreviated for privacy.
+        </p>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="pricing__inner">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Enrolment &amp; Pricing</span>
+          <h2 id="pricing-heading">One offer. Everything included.</h2>
+        </div>
+
+        <div class="pricing__card reveal">
+          <div class="pricing__card-header">
+            <div class="pricing__card-header-inner">
+              <h2>Expert-Level Contract Drafting &amp; Freelancing</h2>
+              <p>
+                6-Month Live Online Course · July 2026 Batch · Lawctopus Law
+                School
+              </p>
+              <div class="pricing__amounts">
+                <span
+                  class="pricing__old"
+                  aria-label="Original price: 60,000 rupees"
+                  >₹60,000</span
+                >
+                <span
+                  class="pricing__new"
+                  aria-label="Current price: 24,999 rupees"
+                  >₹24,999</span
+                >
+                <span class="pricing__save">Save ₹35,001</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing__card-body">
+            <span class="pricing__includes-label"
+              >Schedule B — What's Included</span
+            >
+            <ul class="pricing__list" role="list">
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  ><strong>54 LIVE sessions</strong> led by practising industry
+                  experts (each 90 min)</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  >Hands-on drafting of <strong>24+ agreements</strong> across
+                  all major practice areas</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  ><strong>10 personalised assignment reviews</strong> —
+                  detailed feedback on each draft</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  >Full <strong>Upwork + Fiverr freelancing</strong> training
+                  track embedded in the course</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  ><strong>Bi-monthly 1:1 career coaching</strong> with LLS
+                  founders and senior faculty</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  ><strong>Lifetime access</strong> to all recordings, reading
+                  resources, and expert drafts</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  ><strong>Completion Certificate</strong> from Lawctopus Law
+                  School + Merit Certificate for top performers</span
+                >
+              </li>
+              <li>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="9" r="9" fill="rgba(107,28,28,.1)" />
+                  <path
+                    d="M5.5 9l2.5 2.5 4.5-5"
+                    stroke="#6B1C1C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span
+                  >LinkedIn profile review, cover letter feedback, salary
+                  negotiation training</span
+                >
+              </li>
+            </ul>
+
+            <div class="pricing__urgency" role="alert">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 18 18"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="9"
+                  cy="9"
+                  r="7.5"
+                  stroke="#6B1C1C"
+                  stroke-width="1.3"
+                />
+                <path
+                  d="M9 5.5v4M9 11.5v.5"
+                  stroke="#6B1C1C"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span
+                ><strong>July 1 batch — seats are limited.</strong> Early
+                registrations receive priority access to coaching slots.
+                Register now to secure your place.</span
+              >
+            </div>
+
+            <a
+              href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener"
+            >
+              Enroll Now — Reserve My Seat →
+            </a>
+            <p class="pricing__footer">
+              🔒 Secure payment &nbsp;·&nbsp; Completion certificate upon
+              finishing &nbsp;·&nbsp; Lifetime access guaranteed
+            </p>
+          </div>
+        </div>
+
+        <p
+          style="
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.82rem;
+            color: var(--ink-soft);
+          "
+        >
+          Questions about payment or eligibility? Email
+          <a
+            href="mailto:courses@lawctopus.com"
+            style="color: var(--ox); text-decoration: underline"
+            >courses@lawctopus.com</a
+          >
+          or WhatsApp
+          <a
+            href="https://wa.me/919359684056"
+            style="color: var(--ox); text-decoration: underline"
+            >+91 93596 84056</a
+          >
+        </p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-heading">
+      <div class="faq__inner">
+        <div class="faq__header reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 id="faq-heading">Everything you need to know</h2>
+          <p>
+            Still weighing your decision? Here are the questions we hear most
+            often.
+          </p>
+        </div>
+
+        <div class="faq__list" role="list">
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-1"
+            >
+              <span class="faq-item__q"
+                >Who can join this course? Do I need prior legal
+                experience?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-1" role="region">
+              <p>
+                The course is open to law students (3rd year and above),
+                practising lawyers, in-house and compliance professionals, and
+                anyone seeking to build contract drafting expertise. A basic
+                understanding of law is helpful, but Months 1 and 2 are designed
+                to build a strong foundation even if you haven't drafted before.
+                If you're completely new to law, please write to us and we'll
+                advise on the best fit.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-2"
+            >
+              <span class="faq-item__q"
+                >Are the sessions truly live, or are they mostly recorded?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-2" role="region">
+              <p>
+                All 54 sessions are conducted live online — you can attend in
+                real time, ask questions, and participate in the Contract Lab
+                and drafting exercises as they happen. Every live session is
+                also recorded and added to your account within 24–48 hours, so
+                if you miss a session due to work or travel you can catch up.
+                You have lifetime access to all recordings.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-3"
+            >
+              <span class="faq-item__q"
+                >What certificate will I receive, and does it hold value?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-3" role="region">
+              <p>
+                Learners who complete the course receive a Completion
+                Certificate issued by Lawctopus Law School. Top performers
+                additionally receive a Merit Certificate. Lawctopus has a
+                15-year legacy and is one of India's most trusted legal career
+                platforms — over 20,000 learners have gone through LLS
+                programmes. Learners report that the certificate, combined with
+                the portfolio of 10 fine-tuned drafts, has helped them secure
+                internships, jobs, and freelance projects.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-4"
+            >
+              <span class="faq-item__q"
+                >How does the Upwork freelancing training work?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-4" role="region">
+              <p>
+                The freelancing track is embedded across the full 6 months, not
+                squeezed into a single session. You'll learn advanced Upwork
+                profile optimisation, how to write proposals that actually
+                convert, pricing strategies, and how to handle your first client
+                professionally. The training is delivered by a faculty member
+                who is themselves a top-rated Upwork contract drafting
+                freelancer — so the advice is grounded in real platform
+                experience. You'll also get personalised feedback on your Upwork
+                and Fiverr profiles, and direct introductions to freelancing
+                opportunities where possible.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-5"
+            >
+              <span class="faq-item__q"
+                >What does "lifetime access" actually mean?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-5" role="region">
+              <p>
+                Lifetime access means that once you enrol, you retain permanent
+                access to all course materials — recordings of every live
+                session, reading resources, expert-drafted reference contracts,
+                and any supplementary materials added to the course after you
+                join. You can revisit a session on Sale Deeds in two years when
+                you're working on a real estate matter, or re-watch a
+                negotiation workshop before a salary discussion. There is no
+                expiry date on your access.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-item__btn"
+              aria-expanded="false"
+              aria-controls="faq-6"
+            >
+              <span class="faq-item__q"
+                >How do I register, and what payment methods are accepted?</span
+              >
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M2 2l8 8M10 2l-8 8"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-item__body" id="faq-6" role="region">
+              <p>
+                Click any "Enroll Now" button on this page to go to the official
+                registration form on Lawctopus.com. For payment queries,
+                instalment options, or group enrolments, email
+                <a href="mailto:courses@lawctopus.com" style="color: var(--ox)"
+                  >courses@lawctopus.com</a
+                >
+                or call/WhatsApp
+                <a href="https://wa.me/919359684056" style="color: var(--ox)"
+                  >+91 93596 84056</a
+                >
+                (Monday–Friday 10 am–7 pm, Saturday 10 am–2 pm). The team
+                typically responds within a few hours on business days.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- /faq list -->
+      </div>
+    </section>
+
+    <section class="cta-band" aria-label="Final call to action">
+      <div class="cta-band__inner">
+        <svg
+          class="cta-seal"
+          viewBox="0 0 120 120"
+          fill="none"
+          aria-hidden="true"
+        >
+          <g class="seal-rotate">
+            <circle
+              cx="60"
+              cy="60"
+              r="46"
+              stroke="#B8922A"
+              stroke-width="1"
+              stroke-dasharray="2 4"
+              opacity=".6"
+            />
+            <defs>
+              <path id="seal-arc" d="M60 18 a42 42 0 1 1 -.1 0" />
+            </defs>
+            <text
+              font-family="'JetBrains Mono', monospace"
+              font-size="8.5"
+              letter-spacing="3.4"
+              fill="#D4A843"
+              opacity=".85"
+            >
+              <textPath href="#seal-arc" startOffset="0">
+                · LAWCTOPUS LAW SCHOOL · CONTRACT DRAFTING ·
+              </textPath>
+            </text>
+          </g>
+          <circle cx="60" cy="60" r="34" stroke="#B8922A" stroke-width="1.4" />
+          <circle
+            cx="60"
+            cy="60"
+            r="30"
+            stroke="#B8922A"
+            stroke-width=".75"
+            opacity=".5"
+          />
+          <text
+            x="60"
+            y="74"
+            text-anchor="middle"
+            font-family="Fraunces, serif"
+            font-style="italic"
+            font-weight="700"
+            font-size="40"
+            fill="#D4A843"
+          >
+            §
+          </text>
+          <text
+            x="60"
+            y="90"
+            text-anchor="middle"
+            font-family="'JetBrains Mono', monospace"
+            font-size="5.5"
+            letter-spacing="1.5"
+            fill="#B8922A"
+            opacity=".8"
+          >
+            EST · 2010
+          </text>
+        </svg>
+        <span class="eyebrow eyebrow--light">Ready to Begin?</span>
+        <h2>The drafting skill that<br />pays for itself <em>once</em>.</h2>
+        <p>
+          24+ agreements. 54 live sessions. Lifetime access. One decision stands
+          between you and a career-defining skill — and it costs less than a
+          single client retainer.
+        </p>
+        <div class="cta-band__actions">
+          <a
+            href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener"
+          >
+            Enroll &amp; Start Drafting →
+          </a>
+          <a href="mailto:courses@lawctopus.com" class="btn btn--outline"
+            >Ask a Question</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+      <div class="footer__inner">
+        <div>
+          <span class="footer__logo">Lawctopus <span>Law School</span></span>
+          <p class="footer__tagline">
+            India's most trusted legal career platform. 15 years of legal
+            education. 20,000+ lawyers and law students trained.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Course</h4>
+          <ul>
+            <li><a href="#outcomes">Outcomes</a></li>
+            <li><a href="#curriculum">Curriculum</a></li>
+            <li><a href="#freelancing">Freelancing Track</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect
+                x="1"
+                y="3"
+                width="12"
+                height="8"
+                rx="1.5"
+                stroke="rgba(250,247,242,.4)"
+                stroke-width="1.2"
+              />
+              <path
+                d="M1 4l6 4 6-4"
+                stroke="rgba(250,247,242,.4)"
+                stroke-width="1.2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <a href="mailto:courses@lawctopus.com">courses@lawctopus.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 2.5a1 1 0 011-1h1.5l1 2.5-1 1s.5 2 3.5 3l1-1 2.5 1v1.5a1 1 0 01-1 1C5.5 11.5 2 6.5 2 2.5z"
+                stroke="rgba(250,247,242,.4)"
+                stroke-width="1.2"
+              />
+            </svg>
+            <a href="https://wa.me/919359684056">+91 93596 84056</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 14 14"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="7"
+                cy="7"
+                r="5.5"
+                stroke="rgba(250,247,242,.4)"
+                stroke-width="1.2"
+              />
+              <path
+                d="M7 3.5V7l2.5 1.5"
+                stroke="rgba(250,247,242,.4)"
+                stroke-width="1.2"
+                stroke-linecap="round"
+              />
+            </svg>
+            Mon–Fri 10am–7pm · Sat 10am–2pm
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Lawctopus Law School. All rights reserved.</span>
+        <span
+          >Landing page for
+          <a
+            href="https://www.lawctopus.com/expert-level-mastering-contract-drafting-freelancing/"
+            style="color: rgba(250, 247, 242, 0.4); text-decoration: underline"
+            >lawctopus.com</a
+          ></span
+        >
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* --- Sticky nav shadow on scroll --- */
+        const nav = document.getElementById("main-nav");
+        const onScroll = () => {
+          nav.classList.toggle("scrolled", window.scrollY > 20);
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+
+        /* --- Mobile hamburger --- */
+        const hamburger = document.getElementById("nav-hamburger");
+        const navLinks = document.getElementById("nav-links");
+        hamburger.addEventListener("click", () => {
+          const open = navLinks.classList.toggle("open");
+          hamburger.setAttribute("aria-expanded", open);
+        });
+        // Close on nav link click (mobile)
+        navLinks.querySelectorAll("a").forEach((a) => {
+          a.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            hamburger.setAttribute("aria-expanded", "false");
+          });
+        });
+        // Close on outside click
+        document.addEventListener("click", (e) => {
+          if (!nav.contains(e.target)) {
+            navLinks.classList.remove("open");
+            hamburger.setAttribute("aria-expanded", "false");
+          }
+        });
+
+        /* --- Smooth in-page scrolling, offset for the fixed nav --- */
+        const NAV_OFFSET = 84;
+        const prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        document.querySelectorAll('a[href^="#"]').forEach((link) => {
+          link.addEventListener("click", (e) => {
+            const hash = link.getAttribute("href");
+            if (!hash || hash === "#") return;
+            const target = document.getElementById(hash.slice(1));
+            if (!target) return;
+            e.preventDefault();
+            const top =
+              target.getBoundingClientRect().top +
+              window.pageYOffset -
+              NAV_OFFSET;
+            window.scrollTo({
+              top,
+              behavior: prefersReduced ? "auto" : "smooth",
+            });
+            history.pushState(null, "", hash);
+          });
+        });
+
+        /* --- Scroll-reveal (IntersectionObserver) --- */
+        const reveals = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+          reveals.forEach((el) => observer.observe(el));
+        } else {
+          // No IO support — just show everything
+          reveals.forEach((el) => el.classList.add("visible"));
+        }
+
+        /* --- FAQ accordion --- */
+        document.querySelectorAll(".faq-item__btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const item = btn.closest(".faq-item");
+            const isOpen = item.classList.contains("open");
+
+            // Close all
+            document.querySelectorAll(".faq-item").forEach((i) => {
+              i.classList.remove("open");
+              i.querySelector(".faq-item__btn").setAttribute(
+                "aria-expanded",
+                "false",
+              );
+            });
+
+            // Toggle clicked
+            if (!isOpen) {
+              item.classList.add("open");
+              btn.setAttribute("aria-expanded", "true");
+            }
+          });
+        });
+
+        // Keyboard: Enter/Space on FAQ buttons (already handled natively for <button>)
+        // Extra: allow escape to close
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            document.querySelectorAll(".faq-item").forEach((i) => {
+              i.classList.remove("open");
+              i.querySelector(".faq-item__btn").setAttribute(
+                "aria-expanded",
+                "false",
+              );
+            });
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
